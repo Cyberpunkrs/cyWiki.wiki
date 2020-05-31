@@ -29,7 +29,7 @@
     
     **Build web application with Golang**
 
-    _Aprenda a construit uma aplicação web com golang(traduzido em vários idiomas)_
+    _Aprenda a construir uma aplicação web com golang(traduzido em vários idiomas)_
       
     [https://github.com/astaxie/build-web-application-with-golang/](https://github.com/astaxie/build-web-application-with-golang/)
     
